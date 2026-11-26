@@ -74,17 +74,13 @@ Need to audit entire client websites and deliver branded reports? Compare **Link
 | Capability 					  | LinkPulse Free (CLI)| LinkPulse Pro (Desktop App) 	|
 | :--- 						  | :---: 		| :---:   			|
 | Single-page outgoing link & redirect audit 	  | Yes 		| Yes     			|
-| Full-site concurrent crawler 			  | — 			| **Yes** 			|
-| (hundreds/thousands of URLs) 			  | 			|	  			|
+| Full-site concurrent crawler (hundreds/thousands of URLs)			  | — 			| **Yes** 			|
 | `sitemap.xml` & sitemap index auto-discovery 	  | — 			| **Yes** 			|
-| Full On-Page SEO audit (Title, 		  | — 			| **Yes** 			|
-| Meta Description, H1, Alt tags, Canonicals) 	  | 			|	  			|
+| Full On-Page SEO audit (Title, Meta Description, H1, Alt tags, Canonicals)		  | — 			| **Yes** 			|
 | Duplicate Title & Meta Description detection 	  | — 			| **Yes** 			|
-| White-Label Executive HTML Report 		  | — 			| **Yes** 			|
-| (custom agency logo, brand color, PDF-ready) 	  | 			|	  			|
+| White-Label Executive HTML Report (custom agency logo, brand color, PDF-ready)		  | — 			| **Yes** 			|
 | Formatted Multi-Tab Excel Workbook (`openpyxl`) | — 			| **Yes** 			|
-| Modern CustomTkinter Desktop GUI + 		  | — 			| **Yes** 			|
-| live progress & path exclusions 		  | — 			|	  			|
+| Modern CustomTkinter Desktop GUI + live progress & path exclusions		  | — 			| **Yes** 			|
 
 
 
@@ -112,14 +108,12 @@ Need unlimited crawling depth, multi-format export (HTML/Excel), and batch domai
 
 ### Free (CLI) vs. Pro (GUI + Full Reporting)
 
-| 		Feature 		| Free Version 	| Pro Version 	|
-|					| (This Repo) 	|		|
+| 		Feature 		| Free Version (This Repo)	| Pro Version 	|
 | 		:--- 			| 	:---: 	| 	:---: 	|
 | Local Broken Link & Status Check 	| 	✅ 	| 	✅ 	|
 | Desktop Interface (CustomTkinter GUI) | 	❌ 	| 	✅ 	|
 | Unlimited Page Crawl Depth 		| 	❌ 	| 	✅ 	|
-| Exportable HTML & Excel (`.xlsx`) 	| 	❌ 	| 	✅ 	|
-| Reports 				|		|		|
+| Exportable HTML & Excel (`.xlsx`) Reports	| 	❌ 	| 	✅ 	|
 | Priority Updates & Commercial Use 	| 	❌ 	| 	✅ 	|
 
 
