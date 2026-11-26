@@ -85,13 +85,15 @@ Need to audit entire client websites and deliver branded reports? Compare **Link
 
 
 ---
+
 ---
+
 ---
 
 
 ## 🎥 Live Demo
 
-See **LinkPulse SEO Auditor** in action crawling a site and generating reports locally:
+See **LinkPulse Pro SEO Auditor** in action crawling a site and generating reports locally:
 
 [![Watch the Demo](https://img.youtube.com/vi/-n7UJto-b9g/maxresdefault.jpg)](https://youtu.be/-n7UJto-b9g)
 
